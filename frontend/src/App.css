@@ -1,0 +1,5 @@
+* { box-sizing: border-box; margin:0; padding:0; }
+.app-container { width:100vw; height:100vh; background:#0a0a1a; position:relative; }
+.search-overlay { position:absolute; top:20px; left:50%; transform:translateX(-50%); z-index:10; }
+.search-overlay input { padding:8px 16px; border:none; border-radius:20px; width:250px; }
+.tooltip { position:absolute; top:100px; right:30px; background:rgba(0,0,0,0.8); color:white; padding:20px; z-index:20; }
