@@ -71,5 +71,4 @@ insight-engine/
 5. ChromaDB compares the query vector with stored note vectors using cosine distance and returns up to five nearest results.
 6. The frontend highlights matching notes and animates them towards the centre of the 3D scene.
 
-**Interpreting results:** ChromaDB's returned `score` in this implementation is the distance value. With cosine distance, smaller values indicate closer vectors; it should not be interpreted as a percentage or a higher-is-better relevance score.
 
